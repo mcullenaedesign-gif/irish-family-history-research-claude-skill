@@ -5,8 +5,22 @@ description: Plans and analyses family history and genealogy research, with an I
 
 # Irish Family History Research Skill
 
-**Version:** 1.0.6-irish.2
+**Version:** 1.0.6-irish.3
 **Based on:** Family History Research Planning Skill v1.0.6 by emaynard (MIT licence; see LICENSE), with an added Irish research module.
+
+## Before you start: tell the user what this needs
+
+At the start of a new research request, check which of these you have, and tell the user in two or three lines what works now and what they will need to do themselves:
+
+- **Web search:** needed to verify facts. Without it, label facts UNVERIFIED.
+- **A browser you can drive** (Claude in Chrome or the built-in browser): needed to search record sites and read record images. Without it, give the user exact search steps to run.
+- **File reading:** needed for documents the user uploads.
+- **From the user:**
+  - starting facts (names, rough dates, religion, place clues; for land history, the townland and farm location)
+  - a free FamilySearch account signed in in the same browser, for the Registry of Deeds
+  - their own hands for human-verification checks, sign-ins, accepting terms, paying fees, and sites whose terms forbid automated access
+
+Do not attempt verification checks, payments, sign-ins or term acceptance yourself.
 
 ## IRISH ANCESTORS: load `references/irish-research.md` first
 
